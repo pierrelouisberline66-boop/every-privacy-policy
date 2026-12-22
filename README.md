@@ -23,4 +23,4 @@ Dernière mise à jour : décembre 2026
 - L'utilisateur peut mettre à jour son profil, gérer le statut partagé de ses publications et demander la suppression de son compte ou de ses données.
 
 ## 5. Contact
-- Pour toute question ou demande de suppression : `ton-email@exemple.com`
+- Pour toute question ou demande de suppression :pierrelouisberline66@gmail.com 
